@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.galgame.portal.GalgamePortalApplicationTests
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.852 s -- in com.galgame.portal.GalgamePortalApplicationTests
